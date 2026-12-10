@@ -1,12 +1,12 @@
 {
-    "version": "1.1.0",
-    "description": "Local-first, transparent personal memory system for AI coding clients over MCP.",
+    "version": "2.0.0",
+    "description": "Local-first, plain-Markdown personal memory shared by AI agents across clients and machines.",
     "homepage": "https://github.com/kearril/tacit-memory",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kearril/tacit-memory/releases/download/v1.1.0/tacit-1.1.0-win-x64.zip",
-            "hash": "d97f9f285e7ae50822d93fa4a2a6e6d939f96c5eeceb5535b3f6208c99c77a52"
+            "url": "https://github.com/kearril/tacit-memory/releases/download/v2.0.0/tacit-2.0.0-win-x64.zip",
+            "hash": "810670f8647db94dd5d3eed5fe820653e2ac7614f1e3db50e003b42f74f861a3"
         }
     },
     "bin": "tacit.exe",
