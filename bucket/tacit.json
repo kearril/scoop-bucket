@@ -1,22 +1,22 @@
 {
-    "version": "2.0.1",
-    "description": "Local-first, plain-Markdown personal memory shared by AI agents across clients and machines.",
-    "homepage": "https://github.com/kearril/tacit-memory",
+    "version": "2.1.0",
+    "description": "Local-first, plain-Markdown personal context layer shared by AI agents across clients and machines.",
+    "homepage": "https://github.com/kearril/tacit-context",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kearril/tacit-memory/releases/download/v2.0.1/tacit-2.0.1-win-x64.zip",
-            "hash": "0013774ed98101f555e4f7e94a02faf46aa590bb4d5ae6e334122431d87e4342"
+            "url": "https://github.com/kearril/tacit-context/releases/download/v2.1.0/tacit-2.1.0-win-x64.zip",
+            "hash": "73828ea78da3a4e97cbfb7f6121f194a014f48a059f4420742493d8a4a8ea046"
         }
     },
     "bin": "tacit.exe",
     "checkver": {
-        "github": "https://github.com/kearril/tacit-memory"
+        "github": "https://github.com/kearril/tacit-context"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/kearril/tacit-memory/releases/download/v$version/tacit-$version-win-x64.zip",
+                "url": "https://github.com/kearril/tacit-context/releases/download/v$version/tacit-$version-win-x64.zip",
                 "hash": {
                     "url": "$url.sha256"
                 }
