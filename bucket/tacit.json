@@ -1,12 +1,12 @@
 {
-    "version": "2.3.2",
+    "version": "2.4.0",
     "description": "Local-first, plain-Markdown personal context layer shared by AI agents across clients and machines.",
     "homepage": "https://github.com/kearril/tacit-context",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kearril/tacit-context/releases/download/v2.3.2/tacit-2.3.2-win-x64.zip",
-            "hash": "0abced4bf1a485fa6c73cd0d8b41307b41d1157bf410932bab9659fcc6b03424"
+            "url": "https://github.com/kearril/tacit-context/releases/download/v2.4.0/tacit-2.4.0-win-x64.zip",
+            "hash": "acefc3630424c493e3a4b12da4fe390cbf20851de06ed03a90a04a0ba401144d"
         }
     },
     "bin": "tacit.exe",
